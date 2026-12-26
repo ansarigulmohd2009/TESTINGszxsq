@@ -1,5 +1,5 @@
 // ── CONFIG ──────────────────────────────────────────────────────────────────
-const googleScriptUrl = "https://gme-invoiceapp-backend-426403271855.us-central1.run.app";
+const googleScriptUrl = "https://script.google.com/macros/s/AKfycbxhVISVD8xDuKmKNdGNKpKi-6Z3bdKL35KTtDmtOG914xWkS0MRxNty5n5TZwAeW3sFAA/exec";
 // BOQ Quotation only: stored through this Google Apps Script web app. Everything else uses googleScriptUrl above.
 const BOQ_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxhVISVD8xDuKmKNdGNKpKi-6Z3bdKL35KTtDmtOG914xWkS0MRxNty5n5TZwAeW3sFAA/exec";
 
